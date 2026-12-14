@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Автосервис «Помогатор» в Саратове — ремонт иномарок | Ново-Астраханское шоссе, 81к5</title>
+  <meta name="description" content="Ремонт иномарок без сюрпризов в счёте: диагностика на вибростенде, честная смета до начала работ, запчасти в наличии. 4,9 в 2ГИС, премия «Лучший автосервис 2023». Саратов, Ново-Астраханское шоссе, 81к5." />
+  <meta name="theme-color" content="#0A0B0D" />
+  <link rel="canonical" href="https://pomogator-auto.ru/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Автосервис «Помогатор» — ремонт иномарок в Саратове" />
+  <meta property="og:description" content="Диагностика на вибростенде, честная смета и запчасти в наличии. 4,9 в 2ГИС. Ново-Астраханское шоссе, 81к5." />
+  <meta property="og:image" content="assets/photos/hero.jpg" />
+  <meta property="og:url" content="https://pomogator-auto.ru/" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF6B2C'/%3E%3Cpath d='M39 18a8 8 0 0 0-9.9 10.4L18 39.5a4 4 0 0 0 5.7 5.7l11.1-11.1A8 8 0 0 0 45.2 24l-5.3 5.3-3.6-3.6 5.3-5.3A8 8 0 0 0 39 18z' fill='%230A0B0D'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Автосервис «Помогатор»",
+    "description": "Ремонт иномарок, диагностика на вибростенде, ходовая, двигатель, ТО, развал-схождение, шиномонтаж, запчасти в наличии.",
+    "url": "https://pomogator-auto.ru/",
+    "telephone": "+7-8452-99-18-26",
+    "email": "t777112@yandex.ru",
+    "priceRange": "₽₽",
+    "image": ["https://pomogator-auto.ru/assets/photos/hero.jpg"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ново-Астраханское шоссе, 81 к5",
+      "addressLocality": "Саратов",
+      "addressRegion": "Саратовская область",
+      "postalCode": "410039",
+      "addressCountry": "RU"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 51.498169, "longitude": 45.925988 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "16:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "90", "bestRating": "5" },
+    "sameAs": [
+      "https://2gis.ru/saratov/firm/70000001045860034",
+      "https://vk.ru/public211218791"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Услуги автосервиса",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Диагностика ходовой на вибростенде" }, "price": "1500", "priceCurrency": "RUB" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Замена масла" }, "price": "800", "priceCurrency": "RUB" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Замена ремня и роликов ГРМ" }, "price": "4000", "priceCurrency": "RUB" }
+      ]
+    }
+  }
+  </script>
+</head>
+<body id="top">
+
+  <!-- SVG sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 12h4l3 8 4-16 3 8h4"/></symbol>
+    <symbol id="i-engine" viewBox="0 0 24 24"><path d="M6 9h3l2-3h4v3h2l3 3v6h-3l-2 2H8l-2-2H3v-6l3-3z"/><path d="M9 14h6"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 6l16 12M20 6 4 18M12 6l-2.5-2.5M12 6l2.5-2.5M12 18l-2.5 2.5M12 18l2.5 2.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h6.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16v3M19 16v3M3 14l2-6h14l2 6v4H3v-4z"/><circle cx="7.5" cy="14" r="1"/><circle cx="16.5" cy="14" r="1"/></symbol>
+    <symbol id="i-parking" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8 16a6 6 0 0 1 8 0M12 19.5h.01"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Помогатор — на главную">
+        <span class="logo__mark">
+          <svg class="logo__icon"><use href="#i-wrench"/></svg>
+        </span>
+        <span class="logo__text">
+          <strong>ПОМОГАТОР</strong>
+          <small>автосервис · Саратов</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#stand">Диагностика</a>
+        <a href="#prices">Цены</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <span class="status status--header" data-status>
+          <span class="status__dot" data-status-dot></span>
+          <span data-status-text>Проверяем график</span>
+        </span>
+        <a class="header__phone" href="tel:+78452991826">
+          <svg class="icon"><use href="#i-phone"/></svg>
+          <span>+7 (8452) 99-18-26</span>
+        </a>
+        <a href="#booking" class="btn btn--sm">Записаться</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__head">
+      <span class="logo__text">
+        <strong>ПОМОГАТОР</strong>
+        <small>автосервис · Саратов</small>
+      </span>
+      <button class="burger burger--close" id="menuClose" aria-label="Закрыть меню">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="#services"><span>01</span>Услуги</a>
+      <a href="#stand"><span>02</span>Диагностика</a>
+      <a href="#process"><span>03</span>Как мы работаем</a>
+      <a href="#gallery"><span>04</span>Фото сервиса</a>
+      <a href="#reviews"><span>05</span>Отзывы</a>
+      <a href="#prices"><span>06</span>Цены</a>
+      <a href="#booking"><span>07</span>Запись</a>
+      <a href="#contacts"><span>08</span>Контакты</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span class="status" data-status>
+        <span class="status__dot" data-status-dot></span>
+        <span data-status-text>Проверяем график</span>
+      </span>
+      <a class="mobile-menu__phone" href="tel:+78452991826">+7 (8452) 99-18-26</a>
+      <p>Ново-Астраханское шоссе, 81 к5<br />Заводской район, Саратов</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__media">
+        <img src="assets/photos/hero.jpg" alt="Цех автосервиса «Помогатор»: автомобили на подъёмниках" fetchpriority="high" />
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__spot" id="heroSpot" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow"><span class="eyebrow__dot"></span>Автосервис «Помогатор» · Заводской район</p>
+          <h1 class="hero__title">
+            <span class="line">Ремонт иномарок</span>
+            <span class="line"><em>без сюрпризов</em></span>
+            <span class="line">в счёте</span>
+          </h1>
+          <p class="hero__lead">
+            Диагностика на вибростенде, понятная смета до начала работ и запчасти в наличии.
+            <strong>4,9 в 2ГИС</strong> и премия «Лучший автосервис 2023».
+          </p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn magnetic">
+              Записаться на ремонт
+              <svg class="icon"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="tel:+78452991826" class="btn btn--ghost magnetic">
+              <svg class="icon"><use href="#i-phone"/></svg>
+              Позвонить
+            </a>
+          </div>
+          <p class="hero__meta">
+            <span>Пн–Пт 08:00–18:00</span>
+            <span>Сб 08:00–16:00</span>
+            <span>Ново-Астраханское шоссе, 81 к5</span>
+          </p>
+        </div>
+
+        <aside class="hero__card">
+          <div class="hero__rating">
+            <span class="hero__score">4,9</span>
+            <span class="hero__stars" aria-label="Оценка 4,9 из 5">
+              <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+            </span>
+            <span class="hero__votes">90 оценок в 2ГИС</span>
+          </div>
+          <div class="hero__award">
+            <span class="hero__award-badge">2ГИС</span>
+            <span>Премия «Лучший автосервис»<br /><b>2023</b></span>
+          </div>
+          <div class="hero__divider"></div>
+          <div class="hero__status">
+            <span class="status" data-status>
+              <span class="status__dot" data-status-dot></span>
+              <span data-status-text>Проверяем график</span>
+            </span>
+            <span class="hero__status-note">Пн–Пт 8–18 · Сб 8–16 · Вс выходной</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>Диагностика</span><i></i><span>Ходовая</span><i></i><span>Двигатель</span><i></i><span>ТО и масла</span><i></i><span>Развал-схождение</span><i></i><span>Шиномонтаж</span><i></i><span>Электрика</span><i></i><span>Кондиционеры</span><i></i>
+          <span>Диагностика</span><i></i><span>Ходовая</span><i></i><span>Двигатель</span><i></i><span>ТО и масла</span><i></i><span>Развал-схождение</span><i></i><span>Шиномонтаж</span><i></i><span>Электрика</span><i></i><span>Кондиционеры</span><i></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <span class="stat__value"><b data-count="4.9" data-decimals="1">4,9</b></span>
+          <span class="stat__label">рейтинг в 2ГИС</span>
+        </div>
+        <div class="stat reveal" data-delay="80">
+          <span class="stat__value"><b data-count="90">90</b></span>
+          <span class="stat__label">оценок клиентов</span>
+        </div>
+        <div class="stat reveal" data-delay="160">
+          <span class="stat__value"><b data-count="60">60</b><span class="stat__plus">+</span></span>
+          <span class="stat__label">марок в наличии запчастей</span>
+        </div>
+        <div class="stat reveal" data-delay="240">
+          <span class="stat__value"><b data-count="2023">2023</b></span>
+          <span class="stat__label">премия 2ГИС</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker"><span>01</span>Услуги</p>
+            <h2 class="section__title">Что чиним<br /><span class="muted-title">и сколько это стоит</span></h2>
+          </div>
+          <p class="section__lead">Ремонтируем иномарки целиком: от замены масла до капиталки двигателя. Цены — ориентир, точную смету согласуем после диагностики.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Фильтр услуг">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Все услуги</button>
+          <button class="filter" data-filter="diag" role="tab" aria-selected="false">Диагностика</button>
+          <button class="filter" data-filter="chassis" role="tab" aria-selected="false">Ходовая</button>
+          <button class="filter" data-filter="engine" role="tab" aria-selected="false">Двигатель</button>
+          <button class="filter" data-filter="service" role="tab" aria-selected="false">ТО и масла</button>
+          <button class="filter" data-filter="wheels" role="tab" aria-selected="false">Колёса</button>
+          <button class="filter" data-filter="electric" role="tab" aria-selected="false">Электрика</button>
+        </div>
+
+        <div class="services__grid">
+          <article class="service service--feature" data-cat="diag">
+            <img class="service__bg" src="assets/photos/stand.jpg" alt="Стенд развал-схождения в автосервисе «Помогатор»" loading="lazy" />
+            <div class="service__overlay"></div>
+            <div class="service__content">
+              <span class="service__tag">Вибростенд</span>
+              <h3>Диагностика</h3>
+              <p>Ищем причину, а не следствие. Ходовую проверяем на вибростенде — под реальной нагрузкой.</p>
+              <div class="service__foot">
+                <span class="service__price">1 500–2 000 ₽</span>
+                <a href="#booking" class="service__link" aria-label="Записаться на диагностику">
+                  <svg class="icon"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-cat="chassis">
+            <span class="service__icon"><svg><use href="#i-car"/></svg></span>
+            <h3>Ходовая и подвеска</h3>
+            <p>Стойки, сайлентблоки, шаровые, ступицы, пневмоподвеска. По смете после дефектовки.</p>
+            <div class="service__foot">
+              <span class="service__price">по смете</span>
+              <a href="#booking" class="service__link" aria-label="Записаться на ремонт ходовой">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service" data-cat="engine">
+            <span class="service__icon"><svg><use href="#i-engine"/></svg></span>
+            <h3>Двигатель</h3>
+            <p>Бензин и дизель: от замены ГРМ до расточки, гильзовки и опрессовки блока.</p>
+            <div class="service__foot">
+              <span class="service__price">от 4 000 ₽</span>
+              <a href="#booking" class="service__link" aria-label="Записаться на ремонт двигателя">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service" data-cat="service">
+            <span class="service__icon"><svg><use href="#i-scan"/></svg></span>
+            <h3>ТО и масла</h3>
+            <p>Замена масла и фильтров на иномарках. Снятие защиты — без доплаты.</p>
+            <div class="service__foot">
+              <span class="service__price">от 800 ₽</span>
+              <a href="#booking" class="service__link" aria-label="Записаться на ТО">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service" data-cat="chassis">
+            <span class="service__icon"><svg><use href="#i-route"/></svg></span>
+            <h3>Развал-схождение</h3>
+            <p>3D-стенд с углами под каждую марку. Руль выставляем ровно, проверяем после ремонта.</p>
+            <div class="service__foot">
+              <span class="service__price">по смете</span>
+              <a href="#booking" class="service__link" aria-label="Записаться на развал-схождение">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service" data-cat="wheels">
+            <span class="service__icon"><svg><use href="#i-wheel"/></svg></span>
+            <h3>Шиномонтаж</h3>
+            <p>Балансировка, ошиповка, сварка дисков. В сезон записывайтесь заранее.</p>
+            <div class="service__foot">
+              <span class="service__price">по прайсу</span>
+              <a href="#booking" class="service__link" aria-label="Записаться на шиномонтаж">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service" data-cat="electric">
+            <span class="service__icon"><svg><use href="#i-bolt"/></svg></span>
+            <h3>Электрика</h3>
+            <p>Стартеры, генераторы, проводка, датчики и электронные системы автомобиля.</p>
+            <div class="service__foot">
+              <span class="service__price">по смете</span>
+              <a href="#booking" class="service__link" aria-label="Записаться к электрику">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <a class="service service--cta" href="tel:+78452991826" data-cat="all">
+            <span class="service__cta-kicker">Не нашли свою поломку?</span>
+            <span class="service__cta-title">Позвоните —<br />подскажем</span>
+            <span class="service__cta-phone">+7 (8452) 99-18-26</span>
+            <span class="service__cta-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAND -->
+    <section class="section stand" id="stand">
+      <div class="container stand__grid">
+        <div class="stand__media reveal">
+          <img src="assets/photos/ph11.jpg" alt="Вибростенд для диагностики ходовой части" loading="lazy" />
+          <div class="stand__badge">
+            <span class="stand__badge-label">Диагностика ходовой</span>
+            <span class="stand__badge-price">1 500–2 000 ₽</span>
+          </div>
+          <span class="stand__corner" aria-hidden="true"></span>
+        </div>
+
+        <div class="stand__copy">
+          <p class="kicker"><span>02</span>Оборудование</p>
+          <h2 class="section__title">Найти стук,<br />который <em>не слышно</em><br />на подъёмнике</h2>
+          <p class="stand__text">Классический осмотр не всегда показывает люфт: под нагрузкой детали ведут себя иначе. На вибростенде имитируем дорожные нагрузки и находим причину стука, гула или увода — без разборки «наугад».</p>
+          <ul class="stand__list">
+            <li><svg class="icon"><use href="#i-check"/></svg>Имитация неровностей дороги</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Поиск люфтов под нагрузкой</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Проверка на скорости и при торможении</li>
+          </ul>
+          <div class="stand__actions">
+            <a href="#booking" class="btn magnetic">Записаться на диагностику <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="tel:+78452991826" class="link-arrow">Или позвонить <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process">
+      <div class="container process__grid">
+        <div class="process__aside">
+          <p class="kicker"><span>03</span>Как мы работаем</p>
+          <h2 class="section__title">Без «допов»<br />задним числом</h2>
+          <p class="section__lead">Сначала находим причину, потом называем цену. Любые работы и запчасти — только после вашего согласия.</p>
+          <a href="#booking" class="btn btn--ghost magnetic">Записаться <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <div>
+              <h3>Записываетесь</h3>
+              <p>Звонок или форма на сайте. Уточним, что беспокоит, и подберём удобное время.</p>
+            </div>
+          </li>
+          <li class="step reveal" data-delay="60">
+            <span class="step__num">02</span>
+            <div>
+              <h3>Приезжаете на диагностику</h3>
+              <p>Мастер осмотрит автомобиль, при необходимости — на вибростенде и 3D-стенде.</p>
+            </div>
+          </li>
+          <li class="step reveal" data-delay="120">
+            <span class="step__num">03</span>
+            <div>
+              <h3>Согласуем смету</h3>
+              <p>Работы и запчасти — до начала ремонта. Покажем, что и зачем меняем, предложим варианты по бюджету.</p>
+            </div>
+          </li>
+          <li class="step reveal" data-delay="180">
+            <span class="step__num">04</span>
+            <div>
+              <h3>Забираете с гарантией</h3>
+              <p>Отчёт о работах, рекомендации по эксплуатации и гарантия. Запчасти — в наличии или под заказ.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker"><span>04</span>Фото сервиса</p>
+            <h2 class="section__title">Сервис,<br /><span class="muted-title">в который заезжают</span></h2>
+          </div>
+          <p class="section__lead">Настоящий цех, а не картинки из стока: подъёмники, вибростенд, склад запчастей и зона приёмки. Кадры — из карточки 2ГИС.</p>
+        </div>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <button class="gallery__item gallery__item--a" data-src="assets/photos/ph10.jpg" data-caption="Цех: несколько постов и подъёмников">
+            <img src="assets/photos/ph10.jpg" alt="Цех автосервиса с автомобилями на подъёмниках" loading="lazy" />
+            <span class="gallery__cap">Цех</span>
+          </button>
+          <button class="gallery__item gallery__item--b" data-src="assets/photos/ph11.jpg" data-caption="Стенд развал-схождения">
+            <img src="assets/photos/ph11.jpg" alt="Стенд развал-схождения" loading="lazy" />
+            <span class="gallery__cap">Развал-схождение</span>
+          </button>
+          <button class="gallery__item gallery__item--c" data-src="assets/photos/ph04.jpg" data-caption="Подъёмник и зона ремонта">
+            <img src="assets/photos/ph04.jpg" alt="Автомобиль на подъёмнике" loading="lazy" />
+            <span class="gallery__cap">Подъёмники</span>
+          </button>
+          <button class="gallery__item gallery__item--d" data-src="assets/photos/ph08.jpg" data-caption="Зона приёмки и запчастей">
+            <img src="assets/photos/ph08.jpg" alt="Зона приёмки и стеллажи с запчастями" loading="lazy" />
+            <span class="gallery__cap">Приёмка</span>
+          </button>
+          <button class="gallery__item gallery__item--e" data-src="assets/photos/ph07.jpg" data-caption="Станок для расточки и шлифовки">
+            <img src="assets/photos/ph07.jpg" alt="Станок для обработки деталей двигателя" loading="lazy" />
+            <span class="gallery__cap">Механика</span>
+          </button>
+          <button class="gallery__item gallery__item--f" data-src="assets/photos/ph12.jpg" data-caption="Диагностика тормозной системы">
+            <img src="assets/photos/ph12.jpg" alt="Диагностика тормозного диска" loading="lazy" />
+            <span class="gallery__cap">Тормоза</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker"><span>05</span>Отзывы</p>
+            <h2 class="section__title">Говорят<br /><span class="muted-title">клиенты</span></h2>
+          </div>
+          <div class="reviews__summary">
+            <div class="reviews__score">
+              <span>4,9</span>
+              <div>
+                <span class="reviews__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                <small>90 оценок · 57 отзывов</small>
+              </div>
+            </div>
+            <a class="link-arrow" href="https://2gis.ru/saratov/firm/70000001045860034" target="_blank" rel="noopener">Все отзывы в 2ГИС <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="reviews__slider">
+          <div class="reviews__track" id="reviewsTrack">
+            <article class="review">
+              <span class="review__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <blockquote>«Обслуживаю свой автомобиль уже много лет только здесь. Каждый раз убеждаюсь в профессионализме мастеров. Отдельное спасибо электрику Александру — золотые руки».</blockquote>
+              <footer><span class="review__avatar">ДН</span><div><b>Дарья Никитина</b><small>2ГИС · 2026</small></div></footer>
+            </article>
+            <article class="review">
+              <span class="review__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <blockquote>«Современный стенд с ПО, где правильные углы и особенности регулировки для каждой марки. Сделали быстро и чётко».</blockquote>
+              <footer><span class="review__avatar">СО</span><div><b>Сергей Окороков</b><small>2ГИС · 2023</small></div></footer>
+            </article>
+            <article class="review">
+              <span class="review__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <blockquote>«Почти всегда в наличии много запчастей на популярные марки. Уже 5 лет доверяю этому сервису вторую машину».</blockquote>
+              <footer><span class="review__avatar">АХ</span><div><b>Антон Худошин</b><small>2ГИС · 2024</small></div></footer>
+            </article>
+            <article class="review">
+              <span class="review__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <blockquote>«Первый сервис, где мне не насчитали кучу миллионов. Мастер устранил проблему лучшим из возможных вариантов. Мастер Артём — спасибо».</blockquote>
+              <footer><span class="review__avatar">МС</span><div><b>Марина Судакова</b><small>2ГИС · 2026</small></div></footer>
+            </article>
+            <article class="review">
+              <span class="review__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <blockquote>«Объясняют первопричину дефекта, дают выбор запчастей по своему бюджету, а не навязывают своё. Устраняют так, что повторно не возвращаешься».</blockquote>
+              <footer><span class="review__avatar">ВЗ</span><div><b>Вадим Задворнов</b><small>2ГИС · 2025</small></div></footer>
+            </article>
+          </div>
+          <div class="reviews__nav">
+            <button class="round-btn" id="revPrev" aria-label="Предыдущий отзыв"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+            <button class="round-btn" id="revNext" aria-label="Следующий отзыв"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section calc" id="prices">
+      <div class="container">
+        <div class="calc__panel">
+          <div class="calc__head">
+            <p class="kicker"><span>06</span>Цены</p>
+            <h2 class="section__title">Соберите смету<br /><span class="muted-title">за 10 секунд</span></h2>
+            <p class="section__lead">Отметьте, что нужно сделать — покажем ориентир по стоимости. Точную цену назовём после диагностики.</p>
+          </div>
+
+          <div class="calc__body">
+            <div class="calc__options">
+              <label class="calc-option">
+                <input type="checkbox" data-price="800" data-name="Замена масла и фильтров" />
+                <span class="calc-option__check"><svg class="icon"><use href="#i-check"/></svg></span>
+                <span class="calc-option__text"><b>Замена масла</b><small>масло и фильтры, снятие защиты</small></span>
+                <span class="calc-option__price">от 800 ₽</span>
+              </label>
+              <label class="calc-option">
+                <input type="checkbox" data-price="1500" data-name="Диагностика ходовой на вибростенде" />
+                <span class="calc-option__check"><svg class="icon"><use href="#i-check"/></svg></span>
+                <span class="calc-option__text"><b>Диагностика ходовой</b><small>на вибростенде, под нагрузкой</small></span>
+                <span class="calc-option__price">1 500–2 000 ₽</span>
+              </label>
+              <label class="calc-option">
+                <input type="checkbox" data-price="4000" data-name="Замена ремня и роликов ГРМ" />
+                <span class="calc-option__check"><svg class="icon"><use href="#i-check"/></svg></span>
+                <span class="calc-option__text"><b>Замена ГРМ</b><small>ремень и ролики, иномарки</small></span>
+                <span class="calc-option__price">от 4 000 ₽</span>
+              </label>
+              <label class="calc-option">
+                <input type="checkbox" data-price="0" data-name="Нужна консультация по ремонту" />
+                <span class="calc-option__check"><svg class="icon"><use href="#i-check"/></svg></span>
+                <span class="calc-option__text"><b>Пока не знаю</b><small>нужна консультация мастера</small></span>
+                <span class="calc-option__price">бесплатно</span>
+              </label>
+            </div>
+
+            <div class="calc__total">
+              <div class="calc__total-label">Ориентир по работам</div>
+              <div class="calc__total-value"><span id="calcSum">—</span><span class="calc__cur" id="calcCur" hidden> ₽</span></div>
+              <p class="calc__note">Стоимость запчастей считается отдельно. Итог — не публичная оферта.</p>
+              <button class="btn btn--block magnetic" id="calcBook">Записаться с этой сметой <svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__aside">
+          <p class="kicker"><span>07</span>Вопросы</p>
+          <h2 class="section__title">Коротко<br /><span class="muted-title">о важном</span></h2>
+          <p class="section__lead">Не нашли ответ? Позвоните — объясним без «менеджерского» тумана.</p>
+          <a href="tel:+78452991826" class="link-arrow">+7 (8452) 99-18-26 <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item" open>
+            <summary>Нужна ли предварительная запись?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Да. Сервис популярный, запись обычно идёт на несколько дней вперёд. Позвоните или оставьте заявку — подберём ближайшее удобное время.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Можно приехать со своими запчастями?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Можно. Также у нас большой склад запчастей для популярных марок — часто нужное есть в наличии. Если детали нет, привезём под заказ.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Даёте ли гарантию на работы?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Да, гарантия обсуждается по каждому виду работ и фиксируется в заказ-наряде. Если что-то пошло не так — разберёмся и исправим.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Сколько стоит диагностика?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Диагностика ходовой на вибростенде — 1 500–2 000 ₽. Компьютерная диагностика и другие виды — уточняйте по телефону: цена зависит от автомобиля и задачи.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Работаете с моей маркой автомобиля?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Ремонтируем иномарки: Audi, BMW, Kia, Hyundai, Toyota, Volkswagen, Ford, Renault, Skoda, Nissan, Mazda, Opel, Honda и ещё десятки марок. Запчасти — более чем на 60 брендов.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Есть ли парковка и как заехать?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Да, 3 бесплатных места. Вход с улицы Ново-Астраханское шоссе, 1 этаж. Если не нашли — позвоните, встретим.</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>Как можно оплатить?<span class="faq__icon"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__answer"><p>Картой, наличными, по QR-коду и банковским переводом. Для юрлиц — оплата по счёту.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="booking">
+      <div class="container booking__grid">
+        <div class="booking__info">
+          <p class="kicker"><span>08</span>Запись</p>
+          <h2 class="section__title">Запишитесь<br /><span class="muted-title">на ремонт</span></h2>
+          <p class="section__lead">Оставьте телефон — перезвоним в рабочее время, уточним детали и подберём время. Или позвоните сами: отвечаем быстро.</p>
+
+          <div class="booking__quick">
+            <a href="tel:+78452991826" class="booking__quick-item">
+              <span class="booking__quick-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <span><small>Основной телефон</small><b>+7 (8452) 99-18-26</b></span>
+            </a>
+            <a href="mailto:t777112@yandex.ru" class="booking__quick-item">
+              <span class="booking__quick-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <span><small>Почта</small><b>t777112@yandex.ru</b></span>
+            </a>
+          </div>
+
+          <div class="booking__hours">
+            <div class="booking__hours-head">
+              <span class="status" data-status>
+                <span class="status__dot" data-status-dot></span>
+                <span data-status-text>Проверяем график</span>
+              </span>
+            </div>
+            <dl>
+              <div><dt>Пн–Пт</dt><dd>08:00–18:00</dd></div>
+              <div><dt>Суббота</dt><dd>08:00–16:00</dd></div>
+              <div><dt>Воскресенье</dt><dd>выходной</dd></div>
+            </dl>
+          </div>
+
+          <div class="booking__extra">
+            <span><svg class="icon"><use href="#i-parking"/></svg>3 бесплатных места</span>
+            <span><svg class="icon"><use href="#i-wifi"/></svg>Wi-Fi</span>
+            <span><svg class="icon"><use href="#i-card"/></svg>Карта · QR · наличные</span>
+          </div>
+        </div>
+
+        <div class="booking__form-wrap">
+          <form class="form" id="bookingForm" novalidate>
+            <div class="form__head">
+              <h3>Заявка на ремонт</h3>
+              <p>Перезвоним в течение рабочего дня</p>
+            </div>
+
+            <div class="form__row">
+              <label class="field">
+                <span>Как вас зовут</span>
+                <input type="text" name="name" placeholder="Иван" autocomplete="name" required />
+                <em class="field__error">Укажите имя</em>
+              </label>
+              <label class="field">
+                <span>Телефон</span>
+                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" inputmode="tel" autocomplete="tel" required />
+                <em class="field__error">Введите телефон</em>
+              </label>
+            </div>
+
+            <div class="form__row">
+              <label class="field">
+                <span>Автомобиль</span>
+                <input type="text" name="car" placeholder="Kia Rio, 2018" autocomplete="off" />
+              </label>
+              <label class="field">
+                <span>Услуга</span>
+                <select name="service" id="formService">
+                  <option value="">Выберите услугу</option>
+                  <option>Диагностика</option>
+                  <option>Ходовая и подвеска</option>
+                  <option>Двигатель</option>
+                  <option>ТО и замена масла</option>
+                  <option>Развал-схождение</option>
+                  <option>Шиномонтаж</option>
+                  <option>Электрика</option>
+                  <option>Кондиционер</option>
+                  <option>Другое</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Что беспокоит? <i>(необязательно)</i></span>
+              <textarea name="comment" rows="3" placeholder="Стук в подвеске на неровностях, горит чек…"></textarea>
+            </label>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" checked required />
+              <span class="consent__box"><svg class="icon"><use href="#i-check"/></svg></span>
+              <span>Согласен на обработку персональных данных и принимаю <a href="privacy.html" target="_blank" rel="noopener">политику конфиденциальности</a></span>
+            </label>
+
+            <button type="submit" class="btn btn--block magnetic" id="formSubmit">Отправить заявку <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой обработки данных. Спам не отправляем.</p>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden>
+            <span class="form-success__icon"><svg class="icon"><use href="#i-check"/></svg></span>
+            <h3>Заявка готова</h3>
+            <p id="formSuccessText">Спасибо! Мы свяжемся с вами в рабочее время.</p>
+            <div class="form-success__actions">
+              <a href="tel:+78452991826" class="btn">Позвонить сейчас <svg class="icon"><use href="#i-phone"/></svg></a>
+              <a href="mailto:t777112@yandex.ru" class="btn btn--ghost" id="formMail" hidden>Отправить на почту <svg class="icon"><use href="#i-mail"/></svg></a>
+              <button type="button" class="btn btn--ghost" id="formAgain">Новая заявка</button>
+            </div>
+            <p class="form-success__hint">Если удобнее письмом — <a href="mailto:t777112@yandex.ru">t777112@yandex.ru</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS / MAP -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker"><span>09</span>Контакты</p>
+            <h2 class="section__title">Приезжайте<br /><span class="muted-title">в Заводской район</span></h2>
+          </div>
+          <p class="section__lead">Ново-Астраханское шоссе, 81 к5. Первый этаж, вход с улицы. Ориентир — вывеска «Автосервис Помогатор».</p>
+        </div>
+
+        <div class="contacts__grid">
+          <div class="contacts__card">
+            <div class="contacts__row">
+              <span class="contacts__icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <div>
+                <small>Адрес</small>
+                <b>Саратов, Ново-Астраханское шоссе, 81 к5</b>
+                <span>Заводской район, 410039 · 1 этаж, вход с шоссе</span>
+              </div>
+            </div>
+            <div class="contacts__row">
+              <span class="contacts__icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <div>
+                <small>Телефоны</small>
+                <b><a href="tel:+78452991826">+7 (8452) 99-18-26</a></b>
+                <span><a href="tel:+78452718899">+7 (8452) 71-88-99</a> · <a href="tel:+78452252605">+7 (8452) 25-26-05</a></span>
+              </div>
+            </div>
+            <div class="contacts__row">
+              <span class="contacts__icon"><svg class="icon"><use href="#i-clock"/></svg></span>
+              <div>
+                <small>Режим работы</small>
+                <b>Пн–Пт 08:00–18:00 · Сб 08:00–16:00</b>
+                <span>Воскресенье — выходной</span>
+              </div>
+            </div>
+            <div class="contacts__row">
+              <span class="contacts__icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <div>
+                <small>Почта и соцсети</small>
+                <b><a href="mailto:t777112@yandex.ru">t777112@yandex.ru</a></b>
+                <span><a href="https://vk.ru/public211218791" target="_blank" rel="noopener">ВКонтакте</a> · <a href="http://max.ru/public211218791" target="_blank" rel="noopener">MAX</a> · <a href="https://2gis.ru/saratov/firm/70000001045860034" target="_blank" rel="noopener">2ГИС</a></span>
+              </div>
+            </div>
+            <div class="contacts__branches">
+              <span class="contacts__branches-label">Второй филиал</span>
+              <b>Симбирская улица, 154Ж</b>
+            </div>
+            <div class="contacts__actions">
+              <a class="btn" href="https://2gis.ru/saratov/firm/70000001045860034" target="_blank" rel="noopener">Построить маршрут <svg class="icon"><use href="#i-route"/></svg></a>
+              <a class="btn btn--ghost" href="https://2gis.ru/saratov/firm/70000001045860034" target="_blank" rel="noopener">2ГИС <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+
+          <div class="contacts__map">
+            <div class="contacts__map-canvas" id="map" role="application" aria-label="Карта: автосервис «Помогатор», Ново-Астраханское шоссе, 81 к5"></div>
+            <div class="contacts__map-card">
+              <span>Саратов, Ново-Астраханское шоссе, 81 к5</span>
+              <a href="https://2gis.ru/saratov/firm/70000001045860034" target="_blank" rel="noopener">Открыть в 2ГИС <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#top" class="footer__brand" aria-label="Помогатор — наверх">
+          <span class="footer__brand-mark"><svg class="logo__icon"><use href="#i-wrench"/></svg></span>
+          <span class="footer__brand-text">ПОМОГАТОР<i>.</i></span>
+        </a>
+        <div class="footer__cols">
+          <div>
+            <span class="footer__label">Сервис</span>
+            <a href="#services">Услуги</a>
+            <a href="#prices">Цены</a>
+            <a href="#gallery">Фото</a>
+            <a href="#reviews">Отзывы</a>
+          </div>
+          <div>
+            <span class="footer__label">Контакты</span>
+            <a href="tel:+78452991826">+7 (8452) 99-18-26</a>
+            <a href="mailto:t777112@yandex.ru">t777112@yandex.ru</a>
+            <a href="https://2gis.ru/saratov/firm/70000001045860034" target="_blank" rel="noopener">2ГИС</a>
+            <a href="https://vk.ru/public211218791" target="_blank" rel="noopener">ВКонтакте</a>
+          </div>
+          <div>
+            <span class="footer__label">Адрес</span>
+            <span>Ново-Астраханское шоссе, 81 к5</span>
+            <span>Саратов, 410039</span>
+            <span>Пн–Пт 8–18 · Сб 8–16</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Автосервис «Помогатор». ИП Кузьмин Антон Валерьевич · ИНН 645057399454 · ОГРНИП 312645024000076.</p>
+        <p><a href="privacy.html">Политика конфиденциальности</a> · Цены не являются публичной офертой.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BAR -->
+  <div class="mobile-bar">
+    <a href="tel:+78452991826" class="mobile-bar__btn mobile-bar__btn--ghost">
+      <svg class="icon"><use href="#i-phone"/></svg>Позвонить
+    </a>
+    <a href="#booking" class="mobile-bar__btn">
+      Записаться<svg class="icon"><use href="#i-arrow"/></svg>
+    </a>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Предыдущее фото"><svg class="icon"><use href="#i-chevron-left"/></svg></button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lbImg" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Следующее фото"><svg class="icon"><use href="#i-chevron-right"/></svg></button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
