@@ -37,6 +37,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 96px;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -44,9 +45,16 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.5;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+@supports not (overflow: clip) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
 }
 
 body.menu-open {
@@ -3104,6 +3112,12 @@ ol {
     padding: 64px 0;
   }
 
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+  }
+
   .section__title {
     font-size: clamp(28px, 8vw, 40px);
   }
@@ -3193,7 +3207,8 @@ ol {
   }
 
   .stats__grid {
-    margin-inline: -16px;
+    width: 100%;
+    margin-inline: 0;
   }
 
   .stat {
